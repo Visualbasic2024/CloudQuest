@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Brand colours -->
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_dark">#142C50</color>
+    <color name="primary_light">#DBEAFE</color>
+
+    <!-- Background and cards -->
+    <color name="screen_background">#F3F7FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_border">#DFE7F0</color>
+
+    <!-- Text colours -->
+    <color name="text_primary">#142C50</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- Tier status -->
+    <color name="locked_background">#E2E8F0</color>
+    <color name="locked_text">#64748B</color>
+    <color name="unlocked_green">#16804B</color>
+
+    <!-- Quiz feedback -->
+    <color name="correct_green">#16A34A</color>
+    <color name="correct_background">#DCFCE7</color>
+    <color name="incorrect_red">#DC2626</color>
+    <color name="incorrect_background">#FEE2E2</color>
+
+    <!-- Progress and achievements -->
+    <color name="progress_background">#DFE7F0</color>
+    <color name="achievement_gold">#F59E0B</color>
+    <color name="achievement_locked">#CBD5E1</color>
+
+    <!-- ========================================== -->
+    <!-- SummaryActivity colour resources           -->
+    <!-- ========================================== -->
+
+    <!-- Achievement badge colours -->
+    <color name="achievement_background">#FEF9C3</color>
+    <color name="achievement_border">#FDE68A</color>
+
+</resources>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Application information -->
+    <string name="app_name">CloudQuest</string>
+    <string name="app_subtitle">AWS &amp; Cloud Architecture Prep</string>
+
+    <!-- Learning progress -->
+    <string name="learning_progress">Learning Progress</string>
+    <string name="tiers_completed">Tiers completed</string>
+    <string name="progress_initial">0 / 3</string>
+    <string name="progress_format">%1$d / %2$d</string>
+
+    <!-- Learning tiers -->
+    <string name="learning_tiers">Learning Tiers</string>
+
+    <!-- Foundational tier -->
+    <string name="foundational">Foundational</string>
+    <string name="foundational_description">Cloud computing fundamentals</string>
+
+    <!-- Associate tier -->
+    <string name="associate">Associate</string>
+    <string name="associate_description">AWS services and architecture</string>
+
+    <!-- Professional tier -->
+    <string name="professional">Professional</string>
+    <string name="professional_description">Advanced cloud architecture</string>
+
+    <!-- Scores -->
+    <string name="high_score_initial">High score: 0/10</string>
+    <string name="high_score_format">High score: %1$d/10</string>
+
+    <!-- Buttons and tier status -->
+    <string name="start_quiz">Start Quiz</string>
+    <string name="locked">Locked</string>
+    <string name="unlocked">Unlocked</string>
+
+    <!-- Achievement badges -->
+    <string name="achievement_badges">Achievement Badges</string>
+    <string name="badge_foundational">Foundation</string>
+    <string name="badge_associate">Associate</string>
+    <string name="badge_professional">Professional</string>
+
+    <!-- Accessibility -->
+    <string name="cloud_logo">CloudQuest logo</string>
+    <string name="tier_locked">Tier locked</string>
+    <string name="tier_unlocked">Tier unlocked</string>
+    <string name="badge_locked">Achievement not yet earned</string>
+    <string name="badge_unlocked">Achievement earned</string>
+
+    <string name="badge_foundational_not_earned">Foundational badge not earned</string>
+    <string name="badge_associate_not_earned">Associate badge not earned</string>
+    <string name="badge_professional_not_earned">Professional badge not earned</string>
+
+    <!-- Temporary implementation message -->
+    <string name="quiz_coming_soon">Quiz coming soon</string>
+
+    <!-- Quiz screen information -->
+    <string name="quiz_question_progress">Question %1$d of %2$d</string>
+    <string name="quiz_score_format">Score: %1$d/%2$d</string>
+    <string name="quiz_score_initial">Score: 0/10</string>
+    <string name="quiz_progress_initial">Question 1 of 10</string>
+
+    <!-- Question types -->
+    <string name="quiz_single_choice">Single-choice question</string>
+    <string name="quiz_matching">Matching exercise</string>
+
+    <!-- Question instructions -->
+    <string name="quiz_select_answer">Select one answer</string>
+    <string name="quiz_match_answers">Match each item with the correct answer</string>
+    <string name="quiz_select_match">Select a match</string>
+
+    <!-- Quiz buttons -->
+    <string name="quiz_submit_answer">Submit Answer</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_finish">Finish Quiz</string>
+    <string name="quiz_exit">Exit Quiz</string>
+
+    <!-- Answer feedback -->
+    <string name="quiz_correct_answer">Correct Answer!</string>
+    <string name="quiz_incorrect_answer">Incorrect Answer</string>
+    <string name="quiz_explanation">Explanation</string>
+    <string name="quiz_correct_answer_format">Correct answer: %1$s</string>
+    <string name="quiz_point_earned">+1 point</string>
+    <string name="quiz_no_points">0 points</string>
+
+    <!-- Answer validation -->
+    <string name="quiz_no_answer_selected">Please select an answer.</string>
+    <string name="quiz_incomplete_matching">Please complete all matching pairs.</string>
+    <string name="quiz_no_questions">No questions are available.</string>
+    <string name="quiz_tier_locked">This learning tier is locked.</string>
+
+    <!-- Exit confirmation -->
+    <string name="quiz_exit_title">Exit Quiz?</string>
+    <string name="quiz_exit_message">Your current quiz session will be lost if you exit.</string>
+    <string name="quiz_continue">Continue Quiz</string>
+    <string name="quiz_confirm_exit">Exit</string>
+
+    <!-- Incorrect-question revision -->
+    <string name="quiz_revision_title">Incorrect Question Revision</string>
+    <string name="quiz_revision_description">Practise previously incorrect answers.</string>
+    <string name="quiz_finish_revision">Finish Revision</string>
+    <string name="quiz_revision_complete">Revision Complete!</string>
+
+    <!-- Accessibility -->
+    <string name="quiz_back_description">Return to previous screen</string>
+    <string name="quiz_cloud_description">CloudQuest cloud icon</string>
+
+    <!-- ========================================== -->
+    <!-- SummaryActivity string resources           -->
+    <!-- ========================================== -->
+
+    <!-- Summary screen header -->
+    <string name="summary_title">Quiz Results</string>
+    <string name="summary_revision_title">Revision Results</string>
+
+    <!-- Quiz result status -->
+    <string name="summary_passed">Quiz Passed!</string>
+    <string name="summary_failed">Quiz Not Passed</string>
+    <string name="summary_revision_complete">Revision Complete!</string>
+
+    <!-- Score and percentage -->
+    <string name="summary_score_format">%1$d / %2$d</string>
+    <string name="summary_percentage_format">%1$d%%</string>
+    <string name="summary_score_initial">0 / 10</string>
+    <string name="summary_percentage_initial">0%</string>
+    <string name="summary_passing_score">Minimum passing score: 80%</string>
+
+    <!-- Performance breakdown -->
+    <string name="summary_performance">Performance Breakdown</string>
+    <string name="summary_correct_answers">Correct answers</string>
+    <string name="summary_incorrect_answers">Incorrect answers</string>
+    <string name="summary_answer_count_initial">0</string>
+    <string name="summary_high_score">High Score</string>
+    <string name="summary_new_high_score">New High Score!</string>
+
+    <!-- Tier progression -->
+    <string name="summary_tier_progression">Tier Progression</string>
+    <string name="summary_tier_completed">%1$s Tier Completed!</string>
+    <string name="summary_tier_unlocked">%1$s Unlocked!</string>
+    <string name="summary_tier_unlocked_description">You can now access the %1$s learning tier.</string>
+    <string name="summary_tier_already_unlocked">%1$s is already unlocked.</string>
+    <string name="summary_tier_not_unlocked">Next Tier Remains Locked</string>
+    <string name="summary_retry_description">Achieve at least 80% to complete this tier.</string>
+    <string name="summary_all_tiers_completed">All Learning Tiers Completed!</string>
+    <string name="summary_all_tiers_description">You have successfully completed the CloudQuest learning pathway.</string>
+
+    <!-- Achievement badges -->
+    <string name="summary_achievement_earned">Achievement Earned</string>
+    <string name="summary_achievement_badge">%1$s Badge</string>
+    <string name="summary_achievement_description">%1$s tier completed.</string>
+    <string name="summary_achievement_already_earned">Achievement Already Earned</string>
+
+    <!-- Incorrect-question revision -->
+    <string name="summary_review_incorrect">Review Incorrect Answers</string>
+    <string name="summary_review_incorrect_count">Review Incorrect Answers (%1$d)</string>
+    <string name="summary_no_incorrect_answers">No incorrect answers to review.</string>
+    <string name="summary_perfect_score">Perfect Score!</string>
+    <string name="summary_revision_description">Revision results do not affect official high scores or tier progression.</string>
+
+    <!-- Navigation buttons -->
+    <string name="summary_retry_quiz">Retry Quiz</string>
+    <string name="summary_return_home">Return Home</string>
+    <string name="summary_finish_revision">Finish Revision</string>
+
+    <!-- Error handling -->
+    <string name="summary_invalid_results">Quiz results are unavailable.</string>
+
+    <!-- Accessibility -->
+    <string name="summary_back_description">Return to home screen</string>
+    <string name="summary_passed_description">Quiz passed</string>
+    <string name="summary_failed_description">Quiz not passed</string>
+    <string name="summary_badge_description">Learning achievement badge</string>
+    <string name="summary_unlock_description">Learning tier unlocked</string>
+
+    <!-- Summary performance breakdown -->
+    <string name="summary_performance_breakdown">Performance Breakdown</string>
+
+    <string name="quiz_invalid_question_count">
+    Unable to load the required number of quiz questions.
+    </string>
+
+</resources>
